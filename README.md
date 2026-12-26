@@ -12,7 +12,19 @@ It accompanies the paper *Universities in the Age of AI: A Dated and Testable Fo
 - The effect of AI is **not** known. It enters as three scenarios (Renewal, Drift, Erosion) whose values and weights are **the author's judgement**, not estimates.
 - The medians change little under other assumptions. The probabilities of extreme outcomes change a lot: see `generated/robust_table.tex`.
 
+## Try it in the browser
+
+Download the repository and open `gui/index.html`. It needs no installation and no internet connection, and it sends nothing anywhere. Give your own numbers, or start from Greece, China or Italy, and see at once:
+
+- the forecast with AI next to the future without AI, for every year,
+- the median of each scenario,
+- the probability of any statement of the form "fewer than X entrants in year Y".
+
+"Save my values" writes the two files that `model/uniforecast.py` reads, and the page can open such files too. The page uses its own random draws, so its numbers can differ slightly from those of the Python program (`tests/test_gui.py` allows 0.5% of the entrants of the first year). After changing a configuration in `model/configs`, run `python gui/embed_examples.py`.
+
 ## Install
+
+The rest needs Python.
 
 Python 3.10 or later.
 
@@ -20,7 +32,7 @@ Python 3.10 or later.
 pip install -r model/requirements.txt
 ```
 
-## Make your own forecast
+## Make your own forecast with Python
 
 1. Copy `model/configs/template.json` and `model/configs/template_cohort.csv`.
 2. In the CSV file, give the size of the entry cohort for each year. Two series are better than one: without and with migration.
@@ -66,7 +78,8 @@ The forecast of version 1.0 is frozen. Later forecasts get a new version number 
 |---|---|
 | `model/` | the programs, the data, the configurations and the statements |
 | `generated/`, `figures/` | output of `forecast.py`; do not edit by hand |
-| `tests/` | the configurations reproduce the published forecast |
+| `gui/` | the forecast as a page for the browser |
+| `tests/` | the configurations reproduce the published forecast, and the page agrees with the Python program (needs Node.js) |
 
 ![Entry cohorts by country, 2026 = 100](docs/cohorts.png)
 
