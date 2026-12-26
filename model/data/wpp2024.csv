@@ -1,0 +1,1697 @@
+location,year,series,value
+China,1989,births,27234.008
+China,1990,births,28079.115
+China,1991,births,22645.215
+China,1992,births,21066.913
+China,1993,births,20203.478
+China,1994,births,19528.689
+China,1995,births,19003.368
+China,1996,births,18306.56
+China,1997,births,17677.015
+China,1998,births,17187.249
+China,1999,births,16862.871
+China,2000,births,17551.191
+China,2001,births,16586.483
+China,2002,births,16382.375
+China,2003,births,16221.728
+China,2004,births,16461.427
+China,2005,births,16602.725
+China,2006,births,16868.048
+China,2007,births,17202.357
+China,2008,age18,25407.101
+China,2008,age19,24610.598
+China,2008,age20,25599.86
+China,2008,age21,24138.154
+China,2008,age22,22309.557
+China,2008,births,17712.99
+China,2009,age18,26219.236
+China,2009,age19,25366.391
+China,2009,age20,24566.862
+China,2009,age21,25552.464
+China,2009,age22,24089.669
+China,2009,births,18031.193
+China,2010,age18,21159.488
+China,2010,age19,26197.451
+China,2010,age20,25343.73
+China,2010,age21,24543.346
+China,2010,age22,25527.096
+China,2010,births,17912.367
+China,2011,age18,19723.657
+China,2011,age19,21140.76
+China,2011,age20,26174.163
+China,2011,age21,25319.624
+China,2011,age22,24518.598
+China,2011,births,17824.404
+China,2012,age18,18946.22
+China,2012,age19,19698.743
+China,2012,age20,21112.713
+China,2012,age21,26140.832
+China,2012,age22,25285.295
+China,2012,births,19246.445
+China,2013,age18,18359.755
+China,2013,age19,18933.196
+China,2013,age20,19684.277
+China,2013,age21,21096.338
+China,2013,age22,26120.092
+China,2013,births,18297.106
+China,2014,age18,17915.693
+China,2014,age19,18343.291
+China,2014,age20,18914.947
+China,2014,age21,19664.172
+China,2014,age22,21074.123
+China,2014,births,18769.423
+China,2015,age18,17299.199
+China,2015,age19,17894.101
+China,2015,age20,18319.365
+China,2015,age21,18888.811
+China,2015,age22,19636.031
+China,2015,births,17518.179
+China,2016,age18,16736.904
+China,2016,age19,17269.72
+China,2016,age20,17861.167
+China,2016,age21,18283.594
+China,2016,age22,18850.694
+China,2016,births,18329.285
+China,2017,age18,16321.388
+China,2017,age19,16723.458
+China,2017,age20,17254.647
+China,2017,age21,17844.474
+China,2017,age22,18265.549
+China,2017,births,18260.492
+China,2018,age18,16059.382
+China,2018,age19,16310.175
+China,2018,age20,16710.899
+China,2018,age21,17240.639
+China,2018,age22,17829.055
+China,2018,births,15357.072
+China,2019,age18,16763.363
+China,2019,age19,16045.68
+China,2019,age20,16294.873
+China,2019,age21,16693.993
+China,2019,age22,17222.209
+China,2019,births,14615.866
+China,2020,age18,15867.428
+China,2020,age19,16735.513
+China,2020,age20,16015.026
+China,2020,age21,16261.478
+China,2020,age22,16658.367
+China,2020,births,11843.469
+China,2021,age18,15716.65
+China,2021,age19,15857.894
+China,2021,age20,16724.51
+China,2021,age21,16003.292
+China,2021,age22,16248.608
+China,2021,births,10461.124
+China,2022,age18,15606.251
+China,2022,age19,15698.635
+China,2022,age20,15837.723
+China,2022,age21,16702.086
+China,2022,age22,15979.729
+China,2022,births,9455.32
+China,2023,age18,15880.56
+China,2023,age19,15591.158
+China,2023,age20,15681.751
+China,2023,age21,15819.199
+China,2023,age22,16681.786
+China,2023,births,8899.881
+China,2024,age18,16054.554
+China,2024,age19,15856.949
+China,2024,age20,15564.973
+China,2024,age21,15653.276
+China,2024,age22,15788.903
+China,2024,births,8822.056
+China,2025,age18,16320.428
+China,2025,age19,16004.789
+China,2025,age20,15798.015
+China,2025,age21,15503.502
+China,2025,age22,15596.551
+China,2025,births,8709.352
+China,2026,age18,16676.231
+China,2026,age19,16271.889
+China,2026,age20,15947.326
+China,2026,age21,15738.143
+China,2026,age22,15448.773
+China,2027,age18,17215.577
+China,2027,age19,16628.861
+China,2027,age20,16215.785
+China,2027,age21,15889.012
+China,2027,age22,15685.068
+China,2028,age18,17568.362
+China,2028,age19,17168.608
+China,2028,age20,16573.299
+China,2028,age21,16158.11
+China,2028,age22,15836.691
+China,2029,age18,17477.623
+China,2029,age19,17521.156
+China,2029,age20,17112.684
+China,2029,age21,16515.278
+China,2029,age22,16105.403
+China,2030,age18,17413.681
+China,2030,age19,17430.988
+China,2030,age20,17465.707
+China,2030,age21,17055.098
+China,2030,age22,16463.116
+China,2031,age18,18834.81
+China,2031,age19,17367.696
+China,2031,age20,17376.301
+China,2031,age21,17408.771
+China,2031,age22,17003.54
+China,2032,age18,17915.75
+China,2032,age19,18788.17
+China,2032,age20,17312.822
+China,2032,age21,17319.141
+China,2032,age22,17356.701
+China,2033,age18,18394.901
+China,2033,age19,17869.605
+China,2033,age20,18732.975
+China,2033,age21,17255.893
+China,2033,age22,17267.298
+China,2034,age18,17176.61
+China,2034,age19,18348.806
+China,2034,age20,17814.978
+China,2034,age21,18675.718
+China,2034,age22,17204.293
+China,2035,age18,17995.356
+China,2035,age19,17131.508
+China,2035,age20,18294.715
+China,2035,age21,17758.857
+China,2035,age22,18624.336
+China,2036,age18,17936.388
+China,2036,age19,17950.325
+China,2036,age20,17078.208
+China,2036,age21,18238.817
+China,2036,age22,17708.264
+China,2037,age18,15073.088
+China,2037,age19,17891.574
+China,2037,age20,17896.973
+China,2037,age21,17022.986
+China,2037,age22,18188.233
+China,2038,age18,14344.799
+China,2038,age19,15029.283
+China,2038,age20,17838.46
+China,2038,age21,17841.673
+China,2038,age22,16973.07
+China,2039,age18,11615.053
+China,2039,age19,14302.169
+China,2039,age20,14978.213
+China,2039,age21,17784.475
+China,2039,age22,17792.845
+China,2040,age18,10247.875
+China,2040,age19,11572.912
+China,2040,age20,14251.017
+China,2040,age21,14924.841
+China,2040,age22,17735.221
+China,2041,age18,9257.034
+China,2041,age19,10206.5
+China,2041,age20,11523.064
+China,2041,age21,14198.42
+China,2041,age22,14877.187
+China,2042,age18,8707.547
+China,2042,age19,9215.958
+China,2042,age20,10157.11
+China,2042,age21,11471.414
+China,2042,age22,14151.04
+Greece,1989,births,108.997
+Greece,1990,births,108.433
+Greece,1991,births,108.663
+Greece,1992,births,109.146
+Greece,1993,births,108.149
+Greece,1994,births,108.268
+Greece,1995,births,107.111
+Greece,1996,births,106.457
+Greece,1997,births,106.744
+Greece,1998,births,106.072
+Greece,1999,births,105.734
+Greece,2000,births,106.714
+Greece,2001,births,106.792
+Greece,2002,births,107.716
+Greece,2003,births,107.321
+Greece,2004,births,107.602
+Greece,2005,births,108.76
+Greece,2006,births,111.92
+Greece,2007,births,112.28
+Greece,2008,age18,125.885
+Greece,2008,age19,130.127
+Greece,2008,age20,124.588
+Greece,2008,age21,133.613
+Greece,2008,age22,136.697
+Greece,2008,births,117.689
+Greece,2009,age18,123.354
+Greece,2009,age19,126.4
+Greece,2009,age20,130.992
+Greece,2009,age21,125.249
+Greece,2009,age22,134.358
+Greece,2009,births,117.91
+Greece,2010,age18,123.657
+Greece,2010,age19,123.609
+Greece,2010,age20,126.908
+Greece,2010,age21,131.374
+Greece,2010,age22,125.602
+Greece,2010,births,114.952
+Greece,2011,age18,118.334
+Greece,2011,age19,123.845
+Greece,2011,age20,123.871
+Greece,2011,age21,127.024
+Greece,2011,age22,131.37
+Greece,2011,births,106.648
+Greece,2012,age18,109.885
+Greece,2012,age19,118.713
+Greece,2012,age20,123.939
+Greece,2012,age21,123.623
+Greece,2012,age22,126.53
+Greece,2012,births,100.775
+Greece,2013,age18,111.67
+Greece,2013,age19,109.66
+Greece,2013,age20,118.162
+Greece,2013,age21,123.023
+Greece,2013,age22,122.444
+Greece,2013,births,94.435
+Greece,2014,age18,108.584
+Greece,2014,age19,111.618
+Greece,2014,age20,109.235
+Greece,2014,age21,117.356
+Greece,2014,age22,121.98
+Greece,2014,births,92.392
+Greece,2015,age18,108.074
+Greece,2015,age19,108.211
+Greece,2015,age20,111.091
+Greece,2015,age21,108.334
+Greece,2015,age22,116.125
+Greece,2015,births,92.051
+Greece,2016,age18,106.834
+Greece,2016,age19,107.953
+Greece,2016,age20,107.7
+Greece,2016,age21,110.225
+Greece,2016,age22,107.218
+Greece,2016,births,93.01
+Greece,2017,age18,106.893
+Greece,2017,age19,107.41
+Greece,2017,age20,108.951
+Greece,2017,age21,108.742
+Greece,2017,age22,111.123
+Greece,2017,births,88.544
+Greece,2018,age18,108.773
+Greece,2018,age19,107.443
+Greece,2018,age20,108.373
+Greece,2018,age21,109.93
+Greece,2018,age22,109.55
+Greece,2018,births,86.431
+Greece,2019,age18,110.941
+Greece,2019,age19,110.536
+Greece,2019,age20,109.258
+Greece,2019,age21,109.875
+Greece,2019,age22,110.994
+Greece,2019,births,83.587
+Greece,2020,age18,110.554
+Greece,2020,age19,112.3
+Greece,2020,age20,112.477
+Greece,2020,age21,111.304
+Greece,2020,age22,111.753
+Greece,2020,births,84.746
+Greece,2021,age18,110.981
+Greece,2021,age19,110.718
+Greece,2021,age20,112.483
+Greece,2021,age21,112.679
+Greece,2021,age22,111.514
+Greece,2021,births,86.163
+Greece,2022,age18,104.53
+Greece,2022,age19,105.964
+Greece,2022,age20,105.112
+Greece,2022,age21,106.435
+Greece,2022,age22,106.348
+Greece,2022,births,74.165
+Greece,2023,age18,103.316
+Greece,2023,age19,103.95
+Greece,2023,age20,105.38
+Greece,2023,age21,104.517
+Greece,2023,age22,105.838
+Greece,2023,births,73.661
+Greece,2024,age18,102.997
+Greece,2024,age19,101.703
+Greece,2024,age20,102.314
+Greece,2024,age21,103.754
+Greece,2024,age22,102.869
+Greece,2024,births,71.411
+Greece,2025,age18,105.554
+Greece,2025,age19,102.502
+Greece,2025,age20,101.191
+Greece,2025,age21,101.474
+Greece,2025,age22,102.158
+Greece,2025,births,68.148
+Greece,2026,age18,105.389
+Greece,2026,age19,107.652
+Greece,2026,age20,105.019
+Greece,2026,age21,103.802
+Greece,2026,age22,103.812
+Greece,2027,age18,111.043
+Greece,2027,age19,107.443
+Greece,2027,age20,110.117
+Greece,2027,age21,107.573
+Greece,2027,age22,106.077
+Greece,2028,age18,113.439
+Greece,2028,age19,113.083
+Greece,2028,age20,109.893
+Greece,2028,age21,112.654
+Greece,2028,age22,109.831
+Greece,2029,age18,109.2
+Greece,2029,age19,115.459
+Greece,2029,age20,115.509
+Greece,2029,age21,112.402
+Greece,2029,age22,114.883
+Greece,2030,age18,105.436
+Greece,2030,age19,111.205
+Greece,2030,age20,117.866
+Greece,2030,age21,117.997
+Greece,2030,age22,114.613
+Greece,2031,age18,100.996
+Greece,2031,age19,107.427
+Greece,2031,age20,113.596
+Greece,2031,age21,120.336
+Greece,2031,age22,120.19
+Greece,2032,age18,96.472
+Greece,2032,age19,102.969
+Greece,2032,age20,109.796
+Greece,2032,age21,116.043
+Greece,2032,age22,122.503
+Greece,2033,age18,95.375
+Greece,2033,age19,98.394
+Greece,2033,age20,105.277
+Greece,2033,age21,112.175
+Greece,2033,age22,118.135
+Greece,2034,age18,95.896
+Greece,2034,age19,97.304
+Greece,2034,age20,100.711
+Greece,2034,age21,107.668
+Greece,2034,age22,114.283
+Greece,2035,age18,97.309
+Greece,2035,age19,97.808
+Greece,2035,age20,99.601
+Greece,2035,age21,103.081
+Greece,2035,age22,109.755
+Greece,2036,age18,91.379
+Greece,2036,age19,99.188
+Greece,2036,age20,100.066
+Greece,2036,age21,101.927
+Greece,2036,age22,105.122
+Greece,2037,age18,87.549
+Greece,2037,age19,93.254
+Greece,2037,age20,101.44
+Greece,2037,age21,102.386
+Greece,2037,age22,103.965
+Greece,2038,age18,82.965
+Greece,2038,age19,89.399
+Greece,2038,age20,95.477
+Greece,2038,age21,103.729
+Greece,2038,age22,104.391
+Greece,2039,age18,82.49
+Greece,2039,age19,84.799
+Greece,2039,age20,91.603
+Greece,2039,age21,97.745
+Greece,2039,age22,105.711
+Greece,2040,age18,83.405
+Greece,2040,age19,84.324
+Greece,2040,age20,87.004
+Greece,2040,age21,93.873
+Greece,2040,age22,99.734
+Greece,2041,age18,73.985
+Greece,2041,age19,85.225
+Greece,2041,age20,86.513
+Greece,2041,age21,89.257
+Greece,2041,age22,95.844
+Greece,2042,age18,74.063
+Greece,2042,age19,75.803
+Greece,2042,age20,87.409
+Greece,2042,age21,88.762
+Greece,2042,age22,91.227
+India,1989,births,28154.987
+India,1990,births,28171.519
+India,1991,births,28305.721
+India,1992,births,28365.203
+India,1993,births,28374.418
+India,1994,births,28512.692
+India,1995,births,28588.052
+India,1996,births,28623.284
+India,1997,births,28659.995
+India,1998,births,28724.933
+India,1999,births,28790.31
+India,2000,births,29111.712
+India,2001,births,29324.93
+India,2002,births,29128.217
+India,2003,births,28794.442
+India,2004,births,28537.736
+India,2005,births,28063.0
+India,2006,births,27637.61
+India,2007,births,27304.621
+India,2008,age18,23986.913
+India,2008,age19,23713.261
+India,2008,age20,23380.0
+India,2008,age21,23183.63
+India,2008,age22,22595.173
+India,2008,births,27186.093
+India,2009,age18,24106.447
+India,2009,age19,23917.383
+India,2009,age20,23638.247
+India,2009,age21,23300.658
+India,2009,age22,23100.83
+India,2009,births,27219.669
+India,2010,age18,24346.085
+India,2010,age19,24060.697
+India,2010,age20,23868.695
+India,2010,age21,23587.118
+India,2010,age22,23247.587
+India,2010,births,26900.711
+India,2011,age18,24531.58
+India,2011,age19,24309.978
+India,2011,age20,24022.836
+India,2011,age21,23829.016
+India,2011,age22,23545.862
+India,2011,births,26681.991
+India,2012,age18,24661.97
+India,2012,age19,24490.807
+India,2012,age20,24266.721
+India,2012,age21,23977.404
+India,2012,age22,23781.518
+India,2012,births,26432.416
+India,2013,age18,24905.19
+India,2013,age19,24624.328
+India,2013,age20,24450.88
+India,2013,age21,24224.699
+India,2013,age22,23933.546
+India,2013,births,25995.998
+India,2014,age18,25105.264
+India,2014,age19,24870.473
+India,2014,age20,24587.727
+India,2014,age21,24412.29
+India,2014,age22,24184.258
+India,2014,births,25050.538
+India,2015,age18,25256.732
+India,2015,age19,25069.719
+India,2015,age20,24832.795
+India,2015,age21,24548.033
+India,2015,age22,24370.548
+India,2015,births,25147.251
+India,2016,age18,25393.857
+India,2016,age19,25209.216
+India,2016,age20,25018.53
+India,2016,age21,24778.397
+India,2016,age22,24490.957
+India,2016,births,25207.147
+India,2017,age18,25577.015
+India,2017,age19,25371.096
+India,2017,age20,25185.576
+India,2017,age21,24993.692
+India,2017,age22,24752.137
+India,2017,births,24466.744
+India,2018,age18,25749.423
+India,2018,age19,25545.134
+India,2018,age20,25337.211
+India,2018,age21,25149.616
+India,2018,age22,24955.652
+India,2018,births,24620.205
+India,2019,age18,26143.649
+India,2019,age19,25708.205
+India,2019,age20,25500.733
+India,2019,age21,25289.858
+India,2019,age22,25099.577
+India,2019,births,24124.983
+India,2020,age18,26432.796
+India,2020,age19,26091.206
+India,2020,age20,25651.405
+India,2020,age21,25439.945
+India,2020,age22,25225.712
+India,2020,births,23485.339
+India,2021,age18,26383.353
+India,2021,age19,26409.986
+India,2021,age20,26067.325
+India,2021,age21,25626.242
+India,2021,age22,25413.036
+India,2021,births,23321.853
+India,2022,age18,26198.231
+India,2022,age19,26353.133
+India,2022,age20,26377.457
+India,2022,age21,26032.679
+India,2022,age22,25589.546
+India,2022,births,23286.125
+India,2023,age18,26050.845
+India,2023,age19,26137.58
+India,2023,age20,26286.457
+India,2023,age21,26305.646
+India,2023,age22,25956.921
+India,2023,births,23219.489
+India,2024,age18,25707.19
+India,2024,age19,26003.143
+India,2024,age20,26085.341
+India,2024,age21,26230.077
+India,2024,age22,26245.713
+India,2024,births,23186.978
+India,2025,age18,25405.901
+India,2025,age19,25638.542
+India,2025,age20,25923.472
+India,2025,age21,26001.347
+India,2025,age22,26148.94
+India,2025,births,23073.267
+India,2026,age18,25189.42
+India,2026,age19,25340.2
+India,2026,age20,25562.26
+India,2026,age21,25843.143
+India,2026,age22,25924.505
+India,2027,age18,25188.497
+India,2027,age19,25125.038
+India,2027,age20,25265.436
+India,2027,age21,25483.703
+India,2027,age22,25768.199
+India,2028,age18,25329.795
+India,2028,age19,25124.908
+India,2028,age20,25051.284
+India,2028,age21,25188.089
+India,2028,age22,25410.256
+India,2029,age18,25124.895
+India,2029,age19,25266.441
+India,2029,age20,25051.47
+India,2029,age21,24974.472
+India,2029,age22,25115.392
+India,2030,age18,25001.616
+India,2030,age19,25062.116
+India,2030,age20,25193.353
+India,2030,age21,24975.187
+India,2030,age22,24902.642
+India,2031,age18,24844.734
+India,2031,age19,24938.565
+India,2031,age20,24988.702
+India,2031,age21,25116.441
+India,2031,age22,24902.846
+India,2032,age18,24503.384
+India,2032,age19,24781.83
+India,2032,age20,24865.238
+India,2032,age21,24911.96
+India,2032,age22,25044.092
+India,2033,age18,23671.051
+India,2033,age19,24441.008
+India,2033,age20,24708.922
+India,2033,age21,24788.954
+India,2033,age22,24840.266
+India,2034,age18,23821.26
+India,2034,age19,23609.027
+India,2034,age20,24368.083
+India,2034,age21,24632.488
+India,2034,age22,24717.137
+India,2035,age18,23939.185
+India,2035,age19,23759.17
+India,2035,age20,23536.639
+India,2035,age21,24291.896
+India,2035,age22,24560.872
+India,2036,age18,23272.998
+India,2036,age19,23877.082
+India,2036,age20,23686.706
+India,2036,age21,23461.074
+India,2036,age22,24220.667
+India,2037,age18,23461.154
+India,2037,age19,23211.486
+India,2037,age20,23804.724
+India,2037,age21,23611.254
+India,2037,age22,23390.778
+India,2038,age18,23027.027
+India,2038,age19,23399.044
+India,2038,age20,23138.939
+India,2038,age21,23728.516
+India,2038,age22,23540.146
+India,2039,age18,22455.843
+India,2039,age19,22964.948
+India,2039,age20,23326.08
+India,2039,age21,23062.847
+India,2039,age22,23657.016
+India,2040,age18,22323.064
+India,2040,age19,22394.209
+India,2040,age20,22892.352
+India,2040,age21,23249.993
+India,2040,age22,22992.024
+India,2041,age18,22312.622
+India,2041,age19,22261.38
+India,2041,age20,22321.773
+India,2041,age21,22816.351
+India,2041,age22,23178.876
+India,2042,age18,22285.379
+India,2042,age19,22251.374
+India,2042,age20,22189.49
+India,2042,age21,22246.678
+India,2042,age22,22746.21
+Japan,1989,births,1202.924
+Japan,1990,births,1176.898
+Japan,1991,births,1183.921
+Japan,1992,births,1176.074
+Japan,1993,births,1162.375
+Japan,1994,births,1203.544
+Japan,1995,births,1173.598
+Japan,1996,births,1190.199
+Japan,1997,births,1185.425
+Japan,1998,births,1197.529
+Japan,1999,births,1183.436
+Japan,2000,births,1197.065
+Japan,2001,births,1180.835
+Japan,2002,births,1163.599
+Japan,2003,births,1137.89
+Japan,2004,births,1120.731
+Japan,2005,births,1078.811
+Japan,2006,births,1095.688
+Japan,2007,births,1093.907
+Japan,2008,age18,1225.974
+Japan,2008,age19,1276.334
+Japan,2008,age20,1303.608
+Japan,2008,age21,1327.241
+Japan,2008,age22,1364.846
+Japan,2008,births,1094.13
+Japan,2009,age18,1196.777
+Japan,2009,age19,1223.007
+Japan,2009,age20,1271.955
+Japan,2009,age21,1297.988
+Japan,2009,age22,1321.427
+Japan,2009,births,1074.687
+Japan,2010,age18,1199.287
+Japan,2010,age19,1194.156
+Japan,2010,age20,1219.122
+Japan,2010,age21,1266.943
+Japan,2010,age22,1292.791
+Japan,2010,births,1070.6
+Japan,2011,age18,1188.877
+Japan,2011,age19,1196.57
+Japan,2011,age20,1190.132
+Japan,2011,age21,1213.934
+Japan,2011,age22,1261.568
+Japan,2011,births,1050.6
+Japan,2012,age18,1174.298
+Japan,2012,age19,1186.061
+Japan,2012,age20,1193.143
+Japan,2012,age21,1187.073
+Japan,2012,age22,1211.657
+Japan,2012,births,1037.199
+Japan,2013,age18,1216.792
+Japan,2013,age19,1172.277
+Japan,2013,age20,1183.593
+Japan,2013,age21,1190.935
+Japan,2013,age22,1185.404
+Japan,2013,births,1023.434
+Japan,2014,age18,1190.28
+Japan,2014,age19,1214.827
+Japan,2014,age20,1169.875
+Japan,2014,age21,1181.408
+Japan,2014,age22,1189.282
+Japan,2014,births,998.487
+Japan,2015,age18,1207.413
+Japan,2015,age19,1188.549
+Japan,2015,age20,1212.678
+Japan,2015,age21,1167.94
+Japan,2015,age22,1179.928
+Japan,2015,births,994.851
+Japan,2016,age18,1201.943
+Japan,2016,age19,1202.974
+Japan,2016,age20,1183.06
+Japan,2016,age21,1207.87
+Japan,2016,age22,1164.565
+Japan,2016,births,967.96
+Japan,2017,age18,1217.297
+Japan,2017,age19,1202.037
+Japan,2017,age20,1203.044
+Japan,2017,age21,1183.777
+Japan,2017,age22,1210.176
+Japan,2017,births,937.434
+Japan,2018,age18,1208.819
+Japan,2018,age19,1217.384
+Japan,2018,age20,1202.1
+Japan,2018,age21,1203.795
+Japan,2018,age22,1186.203
+Japan,2018,births,910.945
+Japan,2019,age18,1224.73
+Japan,2019,age19,1208.919
+Japan,2019,age20,1217.432
+Japan,2019,age21,1202.836
+Japan,2019,age22,1206.199
+Japan,2019,births,864.781
+Japan,2020,age18,1209.336
+Japan,2020,age19,1224.803
+Japan,2020,age20,1208.969
+Japan,2020,age21,1218.151
+Japan,2020,age22,1205.185
+Japan,2020,births,840.688
+Japan,2021,age18,1194.061
+Japan,2021,age19,1210.312
+Japan,2021,age20,1225.899
+Japan,2021,age21,1210.129
+Japan,2021,age22,1219.321
+Japan,2021,births,810.611
+Japan,2022,age18,1167.976
+Japan,2022,age19,1192.665
+Japan,2022,age20,1208.723
+Japan,2022,age21,1224.16
+Japan,2022,age22,1208.298
+Japan,2022,births,786.576
+Japan,2023,age18,1153.598
+Japan,2023,age19,1173.091
+Japan,2023,age20,1198.378
+Japan,2023,age21,1214.861
+Japan,2023,age22,1230.537
+Japan,2023,births,749.884
+Japan,2024,age18,1115.993
+Japan,2024,age19,1158.761
+Japan,2024,age20,1178.831
+Japan,2024,age21,1204.53
+Japan,2024,age22,1221.268
+Japan,2024,births,750.57
+Japan,2025,age18,1148.274
+Japan,2025,age19,1141.048
+Japan,2025,age20,1188.841
+Japan,2025,age21,1209.89
+Japan,2025,age22,1231.991
+Japan,2025,births,748.163
+Japan,2026,age18,1152.817
+Japan,2026,age19,1172.971
+Japan,2026,age20,1170.719
+Japan,2026,age21,1219.442
+Japan,2026,age22,1236.873
+Japan,2027,age18,1153.852
+Japan,2027,age19,1177.173
+Japan,2027,age20,1202.233
+Japan,2027,age21,1200.887
+Japan,2027,age22,1245.964
+Japan,2028,age18,1132.947
+Japan,2028,age19,1178.065
+Japan,2028,age20,1206.263
+Japan,2028,age21,1232.214
+Japan,2028,age22,1227.255
+Japan,2029,age18,1125.934
+Japan,2029,age19,1157.0
+Japan,2029,age20,1206.957
+Japan,2029,age21,1236.036
+Japan,2029,age22,1258.381
+Japan,2030,age18,1107.558
+Japan,2030,age19,1149.921
+Japan,2030,age20,1185.814
+Japan,2030,age21,1236.654
+Japan,2030,age22,1262.159
+Japan,2031,age18,1096.081
+Japan,2031,age19,1131.347
+Japan,2031,age20,1178.496
+Japan,2031,age21,1215.261
+Japan,2031,age22,1262.534
+Japan,2032,age18,1082.717
+Japan,2032,age19,1119.746
+Japan,2032,age20,1159.776
+Japan,2032,age21,1207.792
+Japan,2032,age22,1241.018
+Japan,2033,age18,1055.403
+Japan,2033,age19,1106.241
+Japan,2033,age20,1148.004
+Japan,2033,age21,1188.898
+Japan,2033,age22,1233.394
+Japan,2034,age18,1055.157
+Japan,2034,age19,1078.833
+Japan,2034,age20,1134.382
+Japan,2034,age21,1177.011
+Japan,2034,age22,1214.417
+Japan,2035,age18,1023.119
+Japan,2035,age19,1078.384
+Japan,2035,age20,1106.737
+Japan,2035,age21,1163.135
+Japan,2035,age22,1202.287
+Japan,2036,age18,988.071
+Japan,2036,age19,1046.147
+Japan,2036,age20,1106.044
+Japan,2036,age21,1135.237
+Japan,2036,age22,1188.167
+Japan,2037,age18,958.393
+Japan,2037,age19,1011.017
+Japan,2037,age20,1073.705
+Japan,2037,age21,1134.44
+Japan,2037,age22,1160.207
+Japan,2038,age18,912.53
+Japan,2038,age19,981.202
+Japan,2038,age20,1038.413
+Japan,2038,age21,1101.935
+Japan,2038,age22,1159.258
+Japan,2039,age18,890.12
+Japan,2039,age19,935.276
+Japan,2039,age20,1008.515
+Japan,2039,age21,1066.569
+Japan,2039,age22,1126.716
+Japan,2040,age18,862.32
+Japan,2040,age19,912.715
+Japan,2040,age20,962.412
+Japan,2040,age21,1036.486
+Japan,2040,age22,1091.185
+Japan,2041,age18,842.109
+Japan,2041,age19,884.748
+Japan,2041,age20,939.651
+Japan,2041,age21,990.179
+Japan,2041,age22,1060.912
+Japan,2042,age18,805.759
+Japan,2042,age19,864.301
+Japan,2042,age20,911.405
+Japan,2042,age21,967.118
+Japan,2042,age22,1014.316
+Republic of Korea,1989,births,663.912
+Republic of Korea,1990,births,684.376
+Republic of Korea,1991,births,729.68
+Republic of Korea,1992,births,739.339
+Republic of Korea,1993,births,711.775
+Republic of Korea,1994,births,704.169
+Republic of Korea,1995,births,692.785
+Republic of Korea,1996,births,672.524
+Republic of Korea,1997,births,653.059
+Republic of Korea,1998,births,624.901
+Republic of Korea,1999,births,607.708
+Republic of Korea,2000,births,599.446
+Republic of Korea,2001,births,541.042
+Republic of Korea,2002,births,489.165
+Republic of Korea,2003,births,472.791
+Republic of Korea,2004,births,455.459
+Republic of Korea,2005,births,432.815
+Republic of Korea,2006,births,440.301
+Republic of Korea,2007,births,462.242
+Republic of Korea,2008,age18,628.611
+Republic of Korea,2008,age19,619.843
+Republic of Korea,2008,age20,624.858
+Republic of Korea,2008,age21,652.257
+Republic of Korea,2008,age22,681.451
+Republic of Korea,2008,births,447.507
+Republic of Korea,2009,age18,646.958
+Republic of Korea,2009,age19,628.862
+Republic of Korea,2009,age20,621.5
+Republic of Korea,2009,age21,628.154
+Republic of Korea,2009,age22,654.418
+Republic of Korea,2009,births,437.242
+Republic of Korea,2010,age18,675.059
+Republic of Korea,2010,age19,647.501
+Republic of Korea,2010,age20,629.111
+Republic of Korea,2010,age21,623.163
+Republic of Korea,2010,age22,631.461
+Republic of Korea,2010,births,449.665
+Republic of Korea,2011,age18,696.876
+Republic of Korea,2011,age19,675.451
+Republic of Korea,2011,age20,648.559
+Republic of Korea,2011,age21,629.991
+Republic of Korea,2011,age22,625.112
+Republic of Korea,2011,births,455.314
+Republic of Korea,2012,age18,709.106
+Republic of Korea,2012,age19,702.473
+Republic of Korea,2012,age20,679.291
+Republic of Korea,2012,age21,652.785
+Republic of Korea,2012,age22,634.729
+Republic of Korea,2012,births,460.037
+Republic of Korea,2013,age18,708.592
+Republic of Korea,2013,age19,709.95
+Republic of Korea,2013,age20,708.065
+Republic of Korea,2013,age21,683.132
+Republic of Korea,2013,age22,657.016
+Republic of Korea,2013,births,433.882
+Republic of Korea,2014,age18,698.246
+Republic of Korea,2014,age19,707.441
+Republic of Korea,2014,age20,710.792
+Republic of Korea,2014,age21,713.659
+Republic of Korea,2014,age22,686.98
+Republic of Korea,2014,births,427.701
+Republic of Korea,2015,age18,680.578
+Republic of Korea,2015,age19,696.124
+Republic of Korea,2015,age20,706.289
+Republic of Korea,2015,age21,711.638
+Republic of Korea,2015,age22,719.261
+Republic of Korea,2015,births,424.787
+Republic of Korea,2016,age18,655.253
+Republic of Korea,2016,age19,679.671
+Republic of Korea,2016,age20,695.346
+Republic of Korea,2016,age21,706.263
+Republic of Korea,2016,age22,713.22
+Republic of Korea,2016,births,397.938
+Republic of Korea,2017,age18,634.313
+Republic of Korea,2017,age19,662.879
+Republic of Korea,2017,age20,687.246
+Republic of Korea,2017,age21,702.204
+Republic of Korea,2017,age22,712.598
+Republic of Korea,2017,births,356.023
+Republic of Korea,2018,age18,618.721
+Republic of Korea,2018,age19,641.56
+Republic of Korea,2018,age20,670.501
+Republic of Korea,2018,age21,694.823
+Republic of Korea,2018,age22,709.066
+Republic of Korea,2018,births,322.572
+Republic of Korea,2019,age18,627.028
+Republic of Korea,2019,age19,624.831
+Republic of Korea,2019,age20,648.803
+Republic of Korea,2019,age21,678.124
+Republic of Korea,2019,age22,702.404
+Republic of Korea,2019,births,295.28
+Republic of Korea,2020,age18,563.74
+Republic of Korea,2020,age19,631.747
+Republic of Korea,2020,age20,630.937
+Republic of Korea,2020,age21,656.046
+Republic of Korea,2020,age22,685.75
+Republic of Korea,2020,births,270.034
+Republic of Korea,2021,age18,502.081
+Republic of Korea,2021,age19,573.449
+Republic of Korea,2021,age20,639.827
+Republic of Korea,2021,age21,640.927
+Republic of Korea,2021,age22,666.375
+Republic of Korea,2021,births,259.3
+Republic of Korea,2022,age18,478.45
+Republic of Korea,2022,age19,501.682
+Republic of Korea,2022,age20,572.86
+Republic of Korea,2022,age21,639.149
+Republic of Korea,2022,age22,640.044
+Republic of Korea,2022,births,256.588
+Republic of Korea,2023,age18,474.797
+Republic of Korea,2023,age19,487.849
+Republic of Korea,2023,age20,509.023
+Republic of Korea,2023,age21,577.453
+Republic of Korea,2023,age22,645.165
+Republic of Korea,2023,births,236.394
+Republic of Korea,2024,age18,444.645
+Republic of Korea,2024,age19,484.247
+Republic of Korea,2024,age20,495.252
+Republic of Korea,2024,age21,513.701
+Republic of Korea,2024,age22,583.574
+Republic of Korea,2024,births,240.982
+Republic of Korea,2025,age18,452.985
+Republic of Korea,2025,age19,455.375
+Republic of Korea,2025,age20,497.123
+Republic of Korea,2025,age21,508.588
+Republic of Korea,2025,age22,525.588
+Republic of Korea,2025,births,245.858
+Republic of Korea,2026,age18,486.441
+Republic of Korea,2026,age19,463.514
+Republic of Korea,2026,age20,468.021
+Republic of Korea,2026,age21,510.195
+Republic of Korea,2026,age22,520.178
+Republic of Korea,2027,age18,474.629
+Republic of Korea,2027,age19,496.899
+Republic of Korea,2027,age20,476.08
+Republic of Korea,2027,age21,481.007
+Republic of Korea,2027,age22,521.687
+Republic of Korea,2028,age18,457.647
+Republic of Korea,2028,age19,484.942
+Republic of Korea,2028,age20,509.291
+Republic of Korea,2028,age21,488.873
+Republic of Korea,2028,age22,492.289
+Republic of Korea,2029,age18,473.143
+Republic of Korea,2029,age19,467.934
+Republic of Korea,2029,age20,497.301
+Republic of Korea,2029,age21,522.044
+Republic of Korea,2029,age22,500.119
+Republic of Korea,2030,age18,489.422
+Republic of Korea,2030,age19,483.312
+Republic of Korea,2030,age20,480.158
+Republic of Korea,2030,age21,509.903
+Republic of Korea,2030,age22,533.118
+Republic of Korea,2031,age18,488.847
+Republic of Korea,2031,age19,499.518
+Republic of Korea,2031,age20,495.451
+Republic of Korea,2031,age21,492.67
+Republic of Korea,2031,age22,520.881
+Republic of Korea,2032,age18,456.143
+Republic of Korea,2032,age19,498.892
+Republic of Korea,2032,age20,511.595
+Republic of Korea,2032,age21,507.895
+Republic of Korea,2032,age22,503.584
+Republic of Korea,2033,age18,451.532
+Republic of Korea,2033,age19,466.107
+Republic of Korea,2033,age20,510.87
+Republic of Korea,2033,age21,523.928
+Republic of Korea,2033,age22,518.692
+Republic of Korea,2034,age18,450.458
+Republic of Korea,2034,age19,461.34
+Republic of Korea,2034,age20,477.905
+Republic of Korea,2034,age21,522.997
+Republic of Korea,2034,age22,534.5
+Republic of Korea,2035,age18,422.32
+Republic of Korea,2035,age19,460.199
+Republic of Korea,2035,age20,473.057
+Republic of Korea,2035,age21,489.948
+Republic of Korea,2035,age22,533.482
+Republic of Korea,2036,age18,376.594
+Republic of Korea,2036,age19,431.986
+Republic of Korea,2036,age20,471.825
+Republic of Korea,2036,age21,485.003
+Republic of Korea,2036,age22,500.339
+Republic of Korea,2037,age18,345.85
+Republic of Korea,2037,age19,386.184
+Republic of Korea,2037,age20,443.519
+Republic of Korea,2037,age21,483.668
+Republic of Korea,2037,age22,495.29
+Republic of Korea,2038,age18,319.578
+Republic of Korea,2038,age19,355.31
+Republic of Korea,2038,age20,397.564
+Republic of Korea,2038,age21,455.192
+Republic of Korea,2038,age22,493.774
+Republic of Korea,2039,age18,286.341
+Republic of Korea,2039,age19,328.927
+Republic of Korea,2039,age20,366.559
+Republic of Korea,2039,age21,409.097
+Republic of Korea,2039,age22,465.153
+Republic of Korea,2040,age18,276.244
+Republic of Korea,2040,age19,295.601
+Republic of Korea,2040,age20,340.07
+Republic of Korea,2040,age21,377.978
+Republic of Korea,2040,age22,418.948
+Republic of Korea,2041,age18,272.404
+Republic of Korea,2041,age19,285.465
+Republic of Korea,2041,age20,306.7
+Republic of Korea,2041,age21,351.444
+Republic of Korea,2041,age22,387.798
+Republic of Korea,2042,age18,254.589
+Republic of Korea,2042,age19,281.467
+Republic of Korea,2042,age20,296.376
+Republic of Korea,2042,age21,317.872
+Republic of Korea,2042,age22,361.053
+Sub-Saharan Africa,1989,births,21810.559
+Sub-Saharan Africa,1990,births,22237.22
+Sub-Saharan Africa,1991,births,22693.296
+Sub-Saharan Africa,1992,births,23148.213
+Sub-Saharan Africa,1993,births,23649.09
+Sub-Saharan Africa,1994,births,24031.231
+Sub-Saharan Africa,1995,births,24713.731
+Sub-Saharan Africa,1996,births,25241.325
+Sub-Saharan Africa,1997,births,25705.464
+Sub-Saharan Africa,1998,births,26205.798
+Sub-Saharan Africa,1999,births,26871.664
+Sub-Saharan Africa,2000,births,27487.242
+Sub-Saharan Africa,2001,births,28090.914
+Sub-Saharan Africa,2002,births,28669.515
+Sub-Saharan Africa,2003,births,29302.251
+Sub-Saharan Africa,2004,births,29993.588
+Sub-Saharan Africa,2005,births,30737.648
+Sub-Saharan Africa,2006,births,31411.631
+Sub-Saharan Africa,2007,births,32029.477
+Sub-Saharan Africa,2008,age18,16719.816
+Sub-Saharan Africa,2008,age19,16229.096
+Sub-Saharan Africa,2008,age20,15757.379
+Sub-Saharan Africa,2008,age21,15310.276
+Sub-Saharan Africa,2008,age22,14830.1
+Sub-Saharan Africa,2008,births,32764.966
+Sub-Saharan Africa,2009,age18,17089.274
+Sub-Saharan Africa,2009,age19,16638.72
+Sub-Saharan Africa,2009,age20,16145.702
+Sub-Saharan Africa,2009,age21,15672.358
+Sub-Saharan Africa,2009,age22,15224.883
+Sub-Saharan Africa,2009,births,33337.692
+Sub-Saharan Africa,2010,age18,17511.705
+Sub-Saharan Africa,2010,age19,17001.674
+Sub-Saharan Africa,2010,age20,16547.778
+Sub-Saharan Africa,2010,age21,16052.865
+Sub-Saharan Africa,2010,age22,15578.761
+Sub-Saharan Africa,2010,births,33934.661
+Sub-Saharan Africa,2011,age18,17968.508
+Sub-Saharan Africa,2011,age19,17434.987
+Sub-Saharan Africa,2011,age20,16923.716
+Sub-Saharan Africa,2011,age21,16469.272
+Sub-Saharan Africa,2011,age22,15974.894
+Sub-Saharan Africa,2011,births,34510.58
+Sub-Saharan Africa,2012,age18,18457.149
+Sub-Saharan Africa,2012,age19,17886.665
+Sub-Saharan Africa,2012,age20,17352.688
+Sub-Saharan Africa,2012,age21,16841.345
+Sub-Saharan Africa,2012,age22,16387.492
+Sub-Saharan Africa,2012,births,35001.928
+Sub-Saharan Africa,2013,age18,18852.899
+Sub-Saharan Africa,2013,age19,18373.424
+Sub-Saharan Africa,2013,age20,17802.569
+Sub-Saharan Africa,2013,age21,17267.001
+Sub-Saharan Africa,2013,age22,16756.137
+Sub-Saharan Africa,2013,births,35460.582
+Sub-Saharan Africa,2014,age18,19491.885
+Sub-Saharan Africa,2014,age19,18775.918
+Sub-Saharan Africa,2014,age20,18289.599
+Sub-Saharan Africa,2014,age21,17719.394
+Sub-Saharan Africa,2014,age22,17183.927
+Sub-Saharan Africa,2014,births,35973.687
+Sub-Saharan Africa,2015,age18,19957.388
+Sub-Saharan Africa,2015,age19,19398.199
+Sub-Saharan Africa,2015,age20,18677.432
+Sub-Saharan Africa,2015,age21,18187.526
+Sub-Saharan Africa,2015,age22,17615.597
+Sub-Saharan Africa,2015,births,36344.181
+Sub-Saharan Africa,2016,age18,20397.926
+Sub-Saharan Africa,2016,age19,19881.325
+Sub-Saharan Africa,2016,age20,19318.975
+Sub-Saharan Africa,2016,age21,18597.319
+Sub-Saharan Africa,2016,age22,18106.605
+Sub-Saharan Africa,2016,births,36704.683
+Sub-Saharan Africa,2017,age18,20920.039
+Sub-Saharan Africa,2017,age19,20299.844
+Sub-Saharan Africa,2017,age20,19776.418
+Sub-Saharan Africa,2017,age21,19208.952
+Sub-Saharan Africa,2017,age22,18485.101
+Sub-Saharan Africa,2017,births,37127.979
+Sub-Saharan Africa,2018,age18,21639.508
+Sub-Saharan Africa,2018,age19,20853.433
+Sub-Saharan Africa,2018,age20,20227.469
+Sub-Saharan Africa,2018,age21,19697.616
+Sub-Saharan Africa,2018,age22,19127.272
+Sub-Saharan Africa,2018,births,37543.933
+Sub-Saharan Africa,2019,age18,22320.81
+Sub-Saharan Africa,2019,age19,21575.591
+Sub-Saharan Africa,2019,age20,20789.157
+Sub-Saharan Africa,2019,age21,20160.845
+Sub-Saharan Africa,2019,age22,19626.767
+Sub-Saharan Africa,2019,births,37964.747
+Sub-Saharan Africa,2020,age18,22975.399
+Sub-Saharan Africa,2020,age19,22252.104
+Sub-Saharan Africa,2020,age20,21502.218
+Sub-Saharan Africa,2020,age21,20715.194
+Sub-Saharan Africa,2020,age22,20084.292
+Sub-Saharan Africa,2020,births,38383.735
+Sub-Saharan Africa,2021,age18,23639.48
+Sub-Saharan Africa,2021,age19,22917.779
+Sub-Saharan Africa,2021,age20,22197.26
+Sub-Saharan Africa,2021,age21,21444.931
+Sub-Saharan Africa,2021,age22,20659.194
+Sub-Saharan Africa,2021,births,39005.03
+Sub-Saharan Africa,2022,age18,24325.043
+Sub-Saharan Africa,2022,age19,23562.207
+Sub-Saharan Africa,2022,age20,22839.631
+Sub-Saharan Africa,2022,age21,22122.063
+Sub-Saharan Africa,2022,age22,21367.82
+Sub-Saharan Africa,2022,births,39563.281
+Sub-Saharan Africa,2023,age18,25066.746
+Sub-Saharan Africa,2023,age19,24242.12
+Sub-Saharan Africa,2023,age20,23475.587
+Sub-Saharan Africa,2023,age21,22750.924
+Sub-Saharan Africa,2023,age22,22032.121
+Sub-Saharan Africa,2023,births,40139.221
+Sub-Saharan Africa,2024,age18,25901.771
+Sub-Saharan Africa,2024,age19,25012.8
+Sub-Saharan Africa,2024,age20,24185.419
+Sub-Saharan Africa,2024,age21,23416.905
+Sub-Saharan Africa,2024,age22,22691.018
+Sub-Saharan Africa,2024,births,40717.612
+Sub-Saharan Africa,2025,age18,26693.752
+Sub-Saharan Africa,2025,age19,25876.497
+Sub-Saharan Africa,2025,age20,24994.327
+Sub-Saharan Africa,2025,age21,24165.906
+Sub-Saharan Africa,2025,age22,23387.077
+Sub-Saharan Africa,2025,births,41209.589
+Sub-Saharan Africa,2026,age18,27403.424
+Sub-Saharan Africa,2026,age19,26660.937
+Sub-Saharan Africa,2026,age20,25849.1
+Sub-Saharan Africa,2026,age21,24964.821
+Sub-Saharan Africa,2026,age22,24124.647
+Sub-Saharan Africa,2027,age18,28114.119
+Sub-Saharan Africa,2027,age19,27370.115
+Sub-Saharan Africa,2027,age20,26632.803
+Sub-Saharan Africa,2027,age21,25818.481
+Sub-Saharan Africa,2027,age22,24922.293
+Sub-Saharan Africa,2028,age18,28774.802
+Sub-Saharan Africa,2028,age19,28083.668
+Sub-Saharan Africa,2028,age20,27345.438
+Sub-Saharan Africa,2028,age21,26605.793
+Sub-Saharan Africa,2028,age22,25779.626
+Sub-Saharan Africa,2029,age18,29418.784
+Sub-Saharan Africa,2029,age19,28742.935
+Sub-Saharan Africa,2029,age20,28057.21
+Sub-Saharan Africa,2029,age21,27316.373
+Sub-Saharan Africa,2029,age22,26564.115
+Sub-Saharan Africa,2030,age18,30000.743
+Sub-Saharan Africa,2030,age19,29387.187
+Sub-Saharan Africa,2030,age20,28716.825
+Sub-Saharan Africa,2030,age21,28028.225
+Sub-Saharan Africa,2030,age22,27274.607
+Sub-Saharan Africa,2031,age18,30532.005
+Sub-Saharan Africa,2031,age19,29969.026
+Sub-Saharan Africa,2031,age20,29360.895
+Sub-Saharan Africa,2031,age21,28687.514
+Sub-Saharan Africa,2031,age22,27985.609
+Sub-Saharan Africa,2032,age18,31035.169
+Sub-Saharan Africa,2032,age19,30501.843
+Sub-Saharan Africa,2032,age20,29944.366
+Sub-Saharan Africa,2032,age21,29333.232
+Sub-Saharan Africa,2032,age22,28646.47
+Sub-Saharan Africa,2033,age18,31616.612
+Sub-Saharan Africa,2033,age19,31004.747
+Sub-Saharan Africa,2033,age20,30476.715
+Sub-Saharan Africa,2033,age21,29915.838
+Sub-Saharan Africa,2033,age22,29290.848
+Sub-Saharan Africa,2034,age18,32073.858
+Sub-Saharan Africa,2034,age19,31586.134
+Sub-Saharan Africa,2034,age20,30979.777
+Sub-Saharan Africa,2034,age21,30448.033
+Sub-Saharan Africa,2034,age22,29872.753
+Sub-Saharan Africa,2035,age18,32551.163
+Sub-Saharan Africa,2035,age19,32045.444
+Sub-Saharan Africa,2035,age20,31563.088
+Sub-Saharan Africa,2035,age21,30953.378
+Sub-Saharan Africa,2035,age22,30407.052
+Sub-Saharan Africa,2036,age18,33086.397
+Sub-Saharan Africa,2036,age19,32525.087
+Sub-Saharan Africa,2036,age20,32024.976
+Sub-Saharan Africa,2036,age21,31538.966
+Sub-Saharan Africa,2036,age22,30914.928
+Sub-Saharan Africa,2037,age18,33637.406
+Sub-Saharan Africa,2037,age19,33060.308
+Sub-Saharan Africa,2037,age20,32504.735
+Sub-Saharan Africa,2037,age21,32000.713
+Sub-Saharan Africa,2037,age22,31499.509
+Sub-Saharan Africa,2038,age18,34165.785
+Sub-Saharan Africa,2038,age19,33612.203
+Sub-Saharan Africa,2038,age20,33040.991
+Sub-Saharan Africa,2038,age21,32481.622
+Sub-Saharan Africa,2038,age22,31962.125
+Sub-Saharan Africa,2039,age18,34668.837
+Sub-Saharan Africa,2039,age19,34141.048
+Sub-Saharan Africa,2039,age20,33593.367
+Sub-Saharan Africa,2039,age21,33018.277
+Sub-Saharan Africa,2039,age22,32443.322
+Sub-Saharan Africa,2040,age18,35335.349
+Sub-Saharan Africa,2040,age19,34644.937
+Sub-Saharan Africa,2040,age20,34123.099
+Sub-Saharan Africa,2040,age21,33571.465
+Sub-Saharan Africa,2040,age22,32980.594
+Sub-Saharan Africa,2041,age18,35834.26
+Sub-Saharan Africa,2041,age19,35311.694
+Sub-Saharan Africa,2041,age20,34627.971
+Sub-Saharan Africa,2041,age21,34102.103
+Sub-Saharan Africa,2041,age22,33534.439
+Sub-Saharan Africa,2042,age18,36443.3
+Sub-Saharan Africa,2042,age19,35810.705
+Sub-Saharan Africa,2042,age20,35294.587
+Sub-Saharan Africa,2042,age21,34607.388
+Sub-Saharan Africa,2042,age22,34065.168
+United States of America,1989,births,4097.527
+United States of America,1990,births,4172.065
+United States of America,1991,births,4114.563
+United States of America,1992,births,4050.344
+United States of America,1993,births,3970.052
+United States of America,1994,births,3906.002
+United States of America,1995,births,3845.004
+United States of America,1996,births,3824.283
+United States of America,1997,births,3807.342
+United States of America,1998,births,3849.741
+United States of America,1999,births,3872.873
+United States of America,2000,births,3956.65
+United States of America,2001,births,3930.346
+United States of America,2002,births,3924.849
+United States of America,2003,births,3983.291
+United States of America,2004,births,4014.648
+United States of America,2005,births,4055.468
+United States of America,2006,births,4179.497
+United States of America,2007,births,4232.701
+United States of America,2008,age18,4434.964
+United States of America,2008,age19,4378.186
+United States of America,2008,age20,4319.39
+United States of America,2008,age21,4296.874
+United States of America,2008,age22,4330.014
+United States of America,2008,births,4184.01
+United States of America,2009,age18,4568.488
+United States of America,2009,age19,4475.496
+United States of America,2009,age20,4416.451
+United States of America,2009,age21,4356.068
+United States of America,2009,age22,4331.278
+United States of America,2009,births,4089.073
+United States of America,2010,age18,4508.853
+United States of America,2010,age19,4608.305
+United States of America,2010,age20,4513.171
+United States of America,2010,age21,4452.443
+United States of America,2010,age22,4389.893
+United States of America,2010,births,3978.953
+United States of America,2011,age18,4452.656
+United States of America,2011,age19,4555.216
+United States of America,2011,age20,4652.146
+United States of America,2011,age21,4555.193
+United States of America,2011,age22,4491.89
+United States of America,2011,births,3942.528
+United States of America,2012,age18,4372.506
+United States of America,2012,age19,4492.588
+United States of America,2012,age20,4595.008
+United States of America,2012,age21,4691.638
+United States of America,2012,age22,4594.094
+United States of America,2012,births,3942.569
+United States of America,2013,age18,4310.488
+United States of America,2013,age19,4412.826
+United States of America,2013,age20,4532.738
+United States of America,2013,age21,4634.795
+United States of America,2013,age22,4730.689
+United States of America,2013,births,3930.896
+United States of America,2014,age18,4255.34
+United States of America,2014,age19,4351.869
+United States of America,2014,age20,4453.972
+United States of America,2014,age21,4573.501
+United States of America,2014,age22,4674.89
+United States of America,2014,births,3984.348
+United States of America,2015,age18,4241.436
+United States of America,2015,age19,4296.908
+United States of America,2015,age20,4393.279
+United States of America,2015,age21,4495.007
+United States of America,2015,age22,4613.762
+United States of America,2015,births,3982.193
+United States of America,2016,age18,4234.57
+United States of America,2016,age19,4284.143
+United States of America,2016,age20,4339.455
+United States of America,2016,age21,4435.476
+United States of America,2016,age22,4536.469
+United States of America,2016,births,3952.809
+United States of America,2017,age18,4298.572
+United States of America,2017,age19,4281.492
+United States of America,2017,age20,4330.963
+United States of America,2017,age21,4385.851
+United States of America,2017,age22,4481.053
+United States of America,2017,births,3872.48
+United States of America,2018,age18,4344.816
+United States of America,2018,age19,4344.813
+United States of America,2018,age20,4327.61
+United States of America,2018,age21,4376.798
+United States of America,2018,age22,4430.991
+United States of America,2018,births,3816.077
+United States of America,2019,age18,4459.843
+United States of America,2019,age19,4388.587
+United States of America,2019,age20,4388.521
+United States of America,2019,age21,4371.003
+United States of America,2019,age22,4419.477
+United States of America,2019,births,3772.693
+United States of America,2020,age18,4440.044
+United States of America,2020,age19,4503.766
+United States of America,2020,age20,4432.49
+United States of America,2020,age21,4432.062
+United States of America,2020,age22,4413.926
+United States of America,2020,births,3641.99
+United States of America,2021,age18,4403.305
+United States of America,2021,age19,4445.171
+United States of America,2021,age20,4508.48
+United States of America,2021,age21,4436.837
+United States of America,2021,age22,4435.95
+United States of America,2021,births,3681.202
+United States of America,2022,age18,4441.277
+United States of America,2022,age19,4417.293
+United States of America,2022,age20,4458.819
+United States of America,2022,age21,4521.696
+United States of America,2022,age22,4449.553
+United States of America,2022,births,3750.379
+United States of America,2023,age18,4455.271
+United States of America,2023,age19,4455.095
+United States of America,2023,age20,4430.878
+United States of America,2023,age21,4472.095
+United States of America,2023,age22,4534.252
+United States of America,2023,births,3657.476
+United States of America,2024,age18,4482.289
+United States of America,2024,age19,4469.643
+United States of America,2024,age20,4469.027
+United States of America,2024,age21,4444.535
+United States of America,2024,age22,4485.633
+United States of America,2024,births,3654.449
+United States of America,2025,age18,4640.099
+United States of America,2025,age19,4565.925
+United States of America,2025,age20,4569.692
+United States of America,2025,age21,4574.166
+United States of America,2025,age22,4542.438
+United States of America,2025,births,3663.798
+United States of America,2026,age18,4706.801
+United States of America,2026,age19,4722.977
+United States of America,2026,age20,4665.137
+United States of America,2026,age21,4673.823
+United States of America,2026,age22,4670.776
+United States of America,2027,age18,4657.189
+United States of America,2027,age19,4789.012
+United States of America,2027,age20,4821.35
+United States of America,2027,age21,4768.311
+United States of America,2027,age22,4769.226
+United States of America,2028,age18,4552.098
+United States of America,2028,age19,4739.726
+United States of America,2028,age20,4887.689
+United States of America,2028,age21,4924.749
+United States of America,2028,age22,4863.912
+United States of America,2029,age18,4437.205
+United States of America,2029,age19,4635.918
+United States of America,2029,age20,4839.87
+United States of America,2029,age21,4992.622
+United States of America,2029,age22,5021.904
+United States of America,2030,age18,4375.983
+United States of America,2030,age19,4520.776
+United States of America,2030,age20,4735.767
+United States of America,2030,age21,4944.374
+United States of America,2030,age22,5089.081
+United States of America,2031,age18,4353.898
+United States of America,2031,age19,4460.09
+United States of America,2031,age20,4621.293
+United States of America,2031,age21,4840.976
+United States of America,2031,age22,5041.477
+United States of America,2032,age18,4322.489
+United States of America,2032,age19,4438.521
+United States of America,2032,age20,4561.241
+United States of America,2032,age21,4727.218
+United States of America,2032,age22,4938.775
+United States of America,2033,age18,4356.806
+United States of America,2033,age19,4407.657
+United States of America,2033,age20,4540.311
+United States of America,2033,age21,4667.875
+United States of America,2033,age22,4825.759
+United States of America,2034,age18,4336.154
+United States of America,2034,age19,4442.357
+United States of America,2034,age20,4509.939
+United States of America,2034,age21,4647.456
+United States of America,2034,age22,4766.922
+United States of America,2035,age18,4288.156
+United States of America,2035,age19,4422.575
+United States of America,2035,age20,4545.627
+United States of America,2035,age21,4618.212
+United States of America,2035,age22,4747.677
+United States of America,2036,age18,4190.255
+United States of America,2036,age19,4374.657
+United States of America,2036,age20,4525.927
+United States of America,2036,age21,4653.911
+United States of America,2036,age22,4718.393
+United States of America,2037,age18,4119.185
+United States of America,2037,age19,4277.052
+United States of America,2037,age20,4478.331
+United States of America,2037,age21,4634.516
+United States of America,2037,age22,4754.298
+United States of America,2038,age18,4069.808
+United States of America,2038,age19,4206.557
+United States of America,2038,age20,4381.421
+United States of America,2038,age21,4587.636
+United States of America,2038,age22,4735.597
+United States of America,2039,age18,3947.089
+United States of America,2039,age19,4157.732
+United States of America,2039,age20,4311.592
+United States of America,2039,age21,4491.463
+United States of America,2039,age22,4689.423
+United States of America,2040,age18,4000.199
+United States of America,2040,age19,4034.79
+United States of America,2040,age20,4262.472
+United States of America,2040,age21,4421.276
+United States of America,2040,age22,4592.764
+United States of America,2041,age18,4091.478
+United States of America,2041,age19,4088.216
+United States of America,2041,age20,4140.008
+United States of America,2041,age21,4372.614
+United States of America,2041,age22,4523.027
+United States of America,2042,age18,4013.702
+United States of America,2042,age19,4179.739
+United States of America,2042,age20,4193.745
+United States of America,2042,age21,4250.585
+United States of America,2042,age22,4474.718
+World,1989,births,142249.031
+World,1990,births,143461.425
+World,1991,births,138306.865
+World,1992,births,136591.255
+World,1993,births,135632.145
+World,1994,births,135142.908
+World,1995,births,134850.043
+World,1996,births,134321.023
+World,1997,births,133985.669
+World,1998,births,133857.525
+World,1999,births,134058.675
+World,2000,births,135758.482
+World,2001,births,135379.993
+World,2002,births,135396.478
+World,2003,births,135700.801
+World,2004,births,136596.328
+World,2005,births,137166.462
+World,2006,births,138469.296
+World,2007,births,139935.794
+World,2008,age18,126488.283
+World,2008,age19,124612.24
+World,2008,age20,124412.187
+World,2008,age21,121987.179
+World,2008,age22,118818.388
+World,2008,births,141758.72
+World,2009,age18,128201.485
+World,2009,age19,126237.826
+World,2009,age20,124363.341
+World,2009,age21,124139.503
+World,2009,age22,121668.784
+World,2009,births,142968.32
+World,2010,age18,123496.276
+World,2010,age19,128047.575
+World,2010,age20,126079.229
+World,2010,age21,124180.996
+World,2010,age22,123923.661
+World,2010,births,143354.237
+World,2011,age18,122247.786
+World,2011,age19,123394.559
+World,2011,age20,127901.008
+World,2011,age21,125883.921
+World,2011,age22,123989.536
+World,2011,births,143878.789
+World,2012,age18,121570.341
+World,2012,age19,122061.02
+World,2012,age20,123172.465
+World,2012,age21,127659.311
+World,2012,age22,125647.963
+World,2012,births,146054.881
+World,2013,age18,121380.223
+World,2013,age19,121367.742
+World,2013,age20,121831.727
+World,2013,age21,122915.292
+World,2013,age22,127380.673
+World,2013,births,145014.783
+World,2014,age18,121507.378
+World,2014,age19,121179.866
+World,2014,age20,121124.469
+World,2014,age21,121567.758
+World,2014,age22,122654.746
+World,2014,births,145268.255
+World,2015,age18,121305.81
+World,2015,age19,121308.977
+World,2015,age20,120943.902
+World,2015,age21,120860.812
+World,2015,age22,121301.869
+World,2015,births,144333.945
+World,2016,age18,121231.544
+World,2016,age19,121127.405
+World,2016,age20,121087.55
+World,2016,age21,120698.693
+World,2016,age22,120622.068
+World,2016,births,144854.1
+World,2017,age18,121502.591
+World,2017,age19,121092.761
+World,2017,age20,120943.907
+World,2017,age21,120864.33
+World,2017,age22,120472.24
+World,2017,births,143601.801
+World,2018,age18,122063.981
+World,2018,age19,121388.058
+World,2018,age20,120938.522
+World,2018,age21,120774.787
+World,2018,age22,120695.978
+World,2018,births,140332.732
+World,2019,age18,124334.403
+World,2019,age19,121956.104
+World,2019,age20,121245.889
+World,2019,age21,120777.45
+World,2019,age22,120633.027
+World,2019,births,138596.791
+World,2020,age18,124034.518
+World,2020,age19,124194.04
+World,2020,age20,121777.608
+World,2020,age21,121048.087
+World,2020,age22,120603.648
+World,2020,births,134719.611
+World,2021,age18,124411.22
+World,2021,age19,123926.252
+World,2021,age20,124056.053
+World,2021,age21,121626.002
+World,2021,age22,120908.171
+World,2021,births,133448.839
+World,2022,age18,125145.552
+World,2022,age19,124273.199
+World,2022,age20,123774.268
+World,2022,age21,123913.179
+World,2022,age22,121502.021
+World,2022,births,132475.391
+World,2023,age18,126353.079
+World,2023,age19,124999.333
+World,2023,age20,124113.55
+World,2023,age21,123619.101
+World,2023,age22,123771.141
+World,2023,births,132110.264
+World,2024,age18,127398.662
+World,2024,age19,126163.25
+World,2024,age20,124794.46
+World,2024,age21,123909.637
+World,2024,age22,123416.388
+World,2024,births,132405.927
+World,2025,age18,129067.679
+World,2025,age19,127410.52
+World,2025,age20,126210.088
+World,2025,age21,124867.557
+World,2025,age22,123971.701
+World,2025,births,132399.173
+World,2026,age18,130985.219
+World,2026,age19,129083.078
+World,2026,age20,127461.667
+World,2026,age21,126288.997
+World,2026,age22,124936.287
+World,2027,age18,133009.599
+World,2027,age19,131003.217
+World,2027,age20,129137.273
+World,2027,age21,127544.585
+World,2027,age22,126362.344
+World,2028,age18,134485.567
+World,2028,age19,133029.49
+World,2028,age20,131059.58
+World,2028,age21,129222.961
+World,2028,age22,127620.935
+World,2029,age18,135001.019
+World,2029,age19,134507.181
+World,2029,age20,133087.493
+World,2029,age21,131147.22
+World,2029,age22,129301.397
+World,2030,age18,135952.864
+World,2030,age19,135024.629
+World,2030,age20,134566.692
+World,2030,age21,133176.418
+World,2030,age22,131227.0
+World,2031,age18,138417.534
+World,2031,age19,135978.029
+World,2031,age20,135086.333
+World,2031,age21,134657.273
+World,2031,age22,133257.423
+World,2032,age18,137314.92
+World,2032,age19,138443.01
+World,2032,age20,136040.307
+World,2032,age21,135178.06
+World,2032,age22,134738.682
+World,2033,age18,137507.428
+World,2033,age19,137342.625
+World,2033,age20,138505.554
+World,2033,age21,136132.618
+World,2033,age22,135260.586
+World,2034,age18,136755.926
+World,2034,age19,137536.927
+World,2034,age20,137407.655
+World,2034,age21,138598.331
+World,2034,age22,136215.953
+World,2035,age18,137526.944
+World,2035,age19,136787.38
+World,2035,age20,137603.642
+World,2035,age21,137502.869
+World,2035,age22,138681.855
+World,2036,age18,136437.363
+World,2036,age19,137560.33
+World,2036,age20,136856.188
+World,2036,age21,137700.734
+World,2036,age22,137589.049
+World,2037,age18,133449.067
+World,2037,age19,136473.049
+World,2037,age20,137631.138
+World,2037,age21,136955.541
+World,2037,age22,137788.843
+World,2038,age18,132053.753
+World,2038,age19,133487.41
+World,2038,age20,136546.356
+World,2038,age21,137732.566
+World,2038,age22,137045.962
+World,2039,age18,128289.248
+World,2039,age19,132094.432
+World,2039,age20,133563.582
+World,2039,age21,136650.507
+World,2039,age22,137825.235
+World,2040,age18,127241.553
+World,2040,age19,128333.031
+World,2040,age20,132173.02
+World,2040,age21,133670.775
+World,2040,age22,136745.932
+World,2041,age18,126305.532
+World,2041,age19,127286.787
+World,2041,age20,128414.996
+World,2041,age21,132282.844
+World,2041,age22,133769.404
+World,2042,age18,126062.153
+World,2042,age19,126352.206
+World,2042,age20,127370.241
+World,2042,age21,128528.393
+World,2042,age22,132384.205

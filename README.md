@@ -1,0 +1,75 @@
+# uniforecast
+
+A dated and testable forecast of the number of new university students to 2040, for Greece and China, and a small model that you can use for **your own country, region or university**.
+
+It accompanies the paper *Universities in the Age of AI: A Dated and Testable Forecast to 2040* (Y. Tzitzikas, 2026).
+
+![Forecast of entrants to Greek public universities](docs/greece.png)
+
+## Read this first
+
+- The number of young people is largely known: those who will enter in 2040 are already born.
+- The effect of AI is **not** known. It enters as three scenarios (Renewal, Drift, Erosion) whose values and weights are **the author's judgement**, not estimates.
+- The medians change little under other assumptions. The probabilities of extreme outcomes change a lot: see `generated/robust_table.tex`.
+
+## Install
+
+Python 3.10 or later.
+
+```
+pip install -r model/requirements.txt
+```
+
+## Make your own forecast
+
+1. Copy `model/configs/template.json` and `model/configs/template_cohort.csv`.
+2. In the CSV file, give the size of the entry cohort for each year. Two series are better than one: without and with migration.
+3. In the JSON file, set the name of your cohort file, the entrants of the first year and, for each scenario, a weight and three values (lowest, most probable, highest):
+
+| Key | Meaning |
+|---|---|
+| `part` | change of participation by the last year, for reasons other than AI |
+| `subst` | share of would-be entrants who choose something else |
+| `new` | adults and international students, as a share of the entrants of the first year |
+| `weight` | probability of the scenario; the weights add up to 1 |
+
+4. Run:
+
+```
+python model/uniforecast.py model/configs/yourfile.json
+```
+
+The scenario values in the template are those of Greece. They only show the format; replace them with your own. The optional keys `trough` and `recov` (demand for computing) are used only by `forecast.py`.
+
+## Reproduce the paper
+
+```
+python model/forecast.py     # all numbers, tables and figures of the paper
+python model/check.py        # independent second implementation, compared with the first
+pip install pytest
+python -m pytest -q
+```
+
+## Score the forecast
+
+`model/statements.csv` has 20 statements with a date, a probability and a definition (some fields contain LaTeX). When outcomes are known, write a file with the columns `id,outcome` (1, 0, void or empty), optionally one with `country,year,entrants`, and run:
+
+```
+python model/score.py outcomes_statements.csv outcomes_entrants.csv
+```
+
+The forecast of version 1.0 is frozen. Later forecasts get a new version number and are scored separately.
+
+## Files
+
+| Folder | Content |
+|---|---|
+| `model/` | the programs, the data, the configurations and the statements |
+| `generated/`, `figures/` | output of `forecast.py`; do not edit by hand |
+| `tests/` | the configurations reproduce the published forecast |
+
+![Entry cohorts by country, 2026 = 100](docs/cohorts.png)
+
+## Licence and citation
+
+Code: Apache License 2.0. Statements, configurations, tables and figures: CC BY 4.0. The demographic data come from Eurostat and the United Nations and keep their own terms. Details are in [NOTICE](NOTICE). To cite, see [CITATION.cff](CITATION.cff).

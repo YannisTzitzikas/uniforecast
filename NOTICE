@@ -1,0 +1,19 @@
+uniforecast: a dated and testable forecast of university entrants to 2040
+Copyright 2026 Yannis Tzitzikas
+(Computer Science Department, University of Crete, and Institute of Computer Science, FORTH)
+
+The software (*.py) is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The author's own statements, scenario configurations, generated tables and figures, that is
+  model/statements.csv   model/configs/   generated/   figures/   docs/
+are licensed under the Creative Commons Attribution 4.0 International licence
+(see LICENSE-CC-BY-4.0.txt, https://creativecommons.org/licenses/by/4.0/).
+
+The data in model/data/ come from third parties and keep their own terms of use:
+  births.csv, age18_observed.csv, age18_projected.csv   Eurostat (demo_gind, demo_pjan, proj_25np),
+                                                       downloaded on 25 December 2026, selected rows
+  wpp2024.csv              United Nations, World Population Prospects 2024, medium variant,
+                           downloaded on 26 December 2026, selected rows
+  greek_admissions.csv     announcements of the Greek ministry of education, as reported by the press
+                           (the source of each figure is in the file)
+The cohort files in model/configs/ are indices calculated from these data.

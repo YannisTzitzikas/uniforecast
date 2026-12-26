@@ -1,0 +1,98 @@
+{
+ "name": "Template: Italy with the scenario values of Greece (shows the format, not a forecast)",
+ "unit": "index, first year = 100",
+ "first_year": 2026,
+ "last_year": 2040,
+ "entrants_first_year": 100,
+ "cohort_file": "template_cohort.csv",
+ "draws": 200000,
+ "seed": 1,
+ "shock_sd": 0.05,
+ "shock_persistence": 0.8,
+ "scenarios": {
+  "Renewal": {
+   "weight": 0.2,
+   "part": [
+    0.0,
+    0.05,
+    0.1
+   ],
+   "subst": [
+    0.0,
+    0.02,
+    0.06
+   ],
+   "new": [
+    0.05,
+    0.12,
+    0.2
+   ],
+   "trough": [
+    0.0,
+    0.05,
+    0.12
+   ],
+   "recov": [
+    0.8,
+    1.0,
+    1.4
+   ]
+  },
+  "Drift": {
+   "weight": 0.55,
+   "part": [
+    -0.05,
+    0.0,
+    0.05
+   ],
+   "subst": [
+    0.04,
+    0.1,
+    0.18
+   ],
+   "new": [
+    0.0,
+    0.03,
+    0.07
+   ],
+   "trough": [
+    0.08,
+    0.18,
+    0.3
+   ],
+   "recov": [
+    0.2,
+    0.5,
+    0.8
+   ]
+  },
+  "Erosion": {
+   "weight": 0.25,
+   "part": [
+    -0.1,
+    -0.05,
+    0.0
+   ],
+   "subst": [
+    0.15,
+    0.25,
+    0.4
+   ],
+   "new": [
+    0.0,
+    0.01,
+    0.02
+   ],
+   "trough": [
+    0.2,
+    0.35,
+    0.5
+   ],
+   "recov": [
+    0.0,
+    0.1,
+    0.3
+   ]
+  }
+ }
+}

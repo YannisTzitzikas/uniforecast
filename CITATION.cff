@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use the model or the data, please cite this work."
+title: "Universities in the Age of AI: A Dated and Testable Forecast to 2040"
+type: software
+version: "1.0"
+date-released: 2026-12-26
+authors:
+  - family-names: Tzitzikas
+    given-names: Yannis
+    affiliation: "University of Crete and FORTH-ICS"
