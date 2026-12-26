@@ -60,6 +60,7 @@ python model/forecast.py     # all numbers, tables and figures of the paper
 python model/check.py        # independent second implementation, compared with the first
 python model/discrimination.py          # when the evidence can tell the forecast from the benchmark
 python model/robust_discrimination.py   # the same under other assumptions, and other benchmarks
+python model/running_example.py         # the small running example of the article (invented numbers) and its figure
 pip install pytest
 python -m pytest -q
 ```
