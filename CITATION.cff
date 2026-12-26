@@ -1,11 +1,14 @@
 cff-version: 1.2.0
 message: "If you use the model or the data, please cite this work."
-title: "Universities in the Age of AI: A Dated and Testable Forecast to 2040"
+title: "uniforecast: a testable forecast of university entrants to 2040 (model, data and statements)"
 type: software
 license: Apache-2.0
 version: "1.0"
+doi: 10.5281/zenodo.25669144
 date-released: 2026-12-26
 authors:
   - family-names: Tzitzikas
     given-names: Yannis
     affiliation: "University of Crete and FORTH-ICS"
+    orcid: "https://orcid.org/0000-0001-8847-2130"
+repository-code: "https://github.com/YannisTzitzikas/uniforecast"

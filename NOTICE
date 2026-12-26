@@ -2,7 +2,7 @@ uniforecast: a dated and testable forecast of university entrants to 2040
 Copyright 2026 Yannis Tzitzikas
 (Computer Science Department, University of Crete, and Institute of Computer Science, FORTH)
 
-The software (*.py) is licensed under the Apache License, Version 2.0 (see LICENSE).
+The software (*.py and gui/index.html) is licensed under the Apache License, Version 2.0 (see LICENSE).
 
 The author's own statements, scenario configurations, generated tables and figures, that is
   model/statements.csv   model/configs/   generated/   figures/   docs/

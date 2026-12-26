@@ -2,7 +2,7 @@
 
 A dated and testable forecast of the number of new university students to 2040, for Greece and China, and a small model that you can use for **your own country, region or university**.
 
-It accompanies the paper *Universities in the Age of AI: A Dated and Testable Forecast to 2040* (Y. Tzitzikas, 2026).
+It accompanies the article *Demography or AI? A Method for Testable Long-Range Forecasts, Applied to University Entrants to 2040* (Y. Tzitzikas, 2026, manuscript).
 
 ![Forecast of entrants to Greek public universities](docs/greece.png)
 
@@ -58,6 +58,8 @@ The scenario values in the template are those of Greece. They only show the form
 ```
 python model/forecast.py     # all numbers, tables and figures of the paper
 python model/check.py        # independent second implementation, compared with the first
+python model/discrimination.py          # when the evidence can tell the forecast from the benchmark
+python model/robust_discrimination.py   # the same under other assumptions, and other benchmarks
 pip install pytest
 python -m pytest -q
 ```
@@ -85,4 +87,4 @@ The forecast of version 1.0 is frozen. Later forecasts get a new version number 
 
 ## Licence and citation
 
-Code: Apache License 2.0. Statements, configurations, tables and figures: CC BY 4.0. The demographic data come from Eurostat and the United Nations and keep their own terms. Details are in [NOTICE](NOTICE). To cite, see [CITATION.cff](CITATION.cff).
+Code: Apache License 2.0. Statements, configurations, tables and figures: CC BY 4.0. The demographic data come from Eurostat and the United Nations and keep their own terms. Details are in [NOTICE](NOTICE). Version 1.0 is archived at Zenodo: [https://doi.org/10.5281/zenodo.25669144](https://doi.org/10.5281/zenodo.25669144). To cite, see [CITATION.cff](CITATION.cff).
