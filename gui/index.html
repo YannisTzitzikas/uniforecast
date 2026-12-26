@@ -32,7 +32,7 @@ details summary{cursor:pointer;color:var(--dark);font-weight:600}
 </style>
 </head>
 <body>
-<header><h1>Make your own forecast of university entrants</h1><p>Give the size of each generation and what you believe about AI. The page shows the forecast next to the future without AI. Everything is calculated on your computer; nothing is sent anywhere.</p></header>
+<header><h1>Make your own forecast of university entrants</h1><p>Give the size of each generation and what you believe about AI. The page shows the full forecast next to demography alone. Everything is calculated on your computer; nothing is sent anywhere.</p></header>
 <main>
 <form id="f" onsubmit="return false">
 <section><h2>1. Start from an example</h2>
@@ -61,8 +61,8 @@ details summary{cursor:pointer;color:var(--dark);font-weight:600}
 <section><div class="cards" id="cards"></div><p id="say"></p></section>
 <p class="hint" id="short" hidden>The period is shorter than ten years. The model assumes that the effect of AI is half complete four to ten years before the last year, so here it begins almost at once. Read the result with care.</p>
 <section><h2>The scenarios</h2><div class="key" id="k1"></div><div class="chart" id="c1"></div></section>
-<section><h2>With AI and without AI</h2><div class="key" id="k2"></div><div class="chart" id="c2"></div>
- <p class="hint">“Without AI” means that only the generations change: nobody chooses something else because of AI, there are no new audiences, and participation stays as it is.</p></section>
+<section><h2>Full forecast and demography only</h2><div class="key" id="k2"></div><div class="chart" id="c2"></div>
+ <p class="hint">“Demography only” means that only the size of the generations changes. The share that enters a university stays as it is today, nobody chooses something else because of AI, and there are no new audiences. It is a point of comparison, not a prediction of a world without AI.</p></section>
 <section><h2>How probable is it?</h2><div class="row"><label>Fewer than<input id="tv" type="number" step="any"></label><label>In the year<select id="ty"></select></label></div><p id="prob" style="font-size:16px" aria-live="polite"></p></section>
 <section><h2>All years</h2><div class="scroll"><table id="t"></table></div></section>
 <p class="hint">The probabilities follow from the values on the left. They are only as good as these values. Model: Y. Tzitzikas, “Demography or AI?”, 2026.</p>
@@ -173,20 +173,20 @@ function run() {
 function show() {
   const {rows: R, c} = res, a = R[0], z = R[R.length - 1], U = c.unit;
   $("short").hidden = z.year - a.year >= 10; const card = (h, b, s) => el("div", {class: "card"}, h, el("b", {}, b), s);
-  $("cards").replaceChildren(card(`With AI, ${z.year}`, num(z.median), `80%: ${num(z.p10)} to ${num(z.p90)}`), card(`Without AI, ${z.year}`, num(z.n50), `80%: ${num(z.n10)} to ${num(z.n90)}`), card(`First year, ${a.year}`, num(c.e0), U));
-  const d = z.median - c.e0, dn = z.n50 - c.e0, w = x => (x < 0 ? "fall by " : "rise by ") + num(Math.abs(x)); $("say").textContent = `By ${z.year} the median is expected to ${w(d)} (${U}). Without AI it would ${w(dn)}.`;
+  $("cards").replaceChildren(card(`Full forecast, ${z.year}`, num(z.median), `80%: ${num(z.p10)} to ${num(z.p90)}`), card(`Demography only, ${z.year}`, num(z.n50), `80%: ${num(z.n10)} to ${num(z.n90)}`), card(`First year, ${a.year}`, num(c.e0), U));
+  const d = z.median - c.e0, dn = z.n50 - c.e0, w = x => (x < 0 ? "fall by " : "rise by ") + num(Math.abs(x)); $("say").textContent = `By ${z.year} the median is expected to ${w(d)} (${U}). With demography only it would ${w(dn)}.`;
   const key = (id, L) => $(id).replaceChildren(...L.map(([t, col, ar, da]) => el("span", {}, el("i", {class: ar ? "a" : "", style: da ? `background:repeating-linear-gradient(90deg,${col} 0 5px,transparent 5px 8px)` : `background:${col}`}), t)));
   key("k1", [...c.scenarios.map((s, i) => [`${s.name} (median)`, COL[i]]), ["80% interval of the whole forecast", "#DDE4E6", 1]]);
   draw("c1", R, [["80%, lower end", "p10", null], ["80%, upper end", "p90", null], ...c.scenarios.map((s, i) => [s.name, r => r.scen[i], COL[i]])], [["p10", "p90", "#DDE4E6"]], "Medians of the scenarios and 80% interval of the forecast by year");
-  key("k2", [["With AI: median", AI], ["With AI: 80% interval", AI, 0, 1], ["Without AI: median", DARK], ["Without AI: 80% interval", "#C4D3D5", 1]]);
-  draw("c2", R, [["With AI", "median", AI], ["With AI, 80% lower", "p10", AI, 1], ["With AI, 80% upper", "p90", AI, 1], ["Without AI", "n50", DARK], ["Without AI, 80% lower", "n10", null], ["Without AI, 80% upper", "n90", null]], [["n10", "n90", "#C4D3D5"]], "Forecast with AI and without AI by year, medians and 80% intervals");
+  key("k2", [["Full forecast: median", AI], ["Full forecast: 80% interval", AI, 0, 1], ["Demography only: median", DARK], ["Demography only: 80% interval", "#C4D3D5", 1]]);
+  draw("c2", R, [["Full forecast", "median", AI], ["Full forecast, 80% lower", "p10", AI, 1], ["Full forecast, 80% upper", "p90", AI, 1], ["Demography only", "n50", DARK], ["Demography only, 80% lower", "n10", null], ["Demography only, 80% upper", "n90", null]], [["n10", "n90", "#C4D3D5"]], "Full forecast and demography only by year, medians and 80% intervals");
   const y = $("ty").value; $("ty").replaceChildren(...R.slice(1).map(r => el("option", {}, String(r.year)))); $("ty").value = R.slice(1).some(r => r.year == y) ? y : z.year; if (!own) $("tv").value = +(z.median * .95).toPrecision(2); prob();
-  const H = ["Year", "Median", "80% interval", ...c.scenarios.map(s => s.name), "Without AI", "80% interval"];
+  const H = ["Year", "Median", "80% interval", ...c.scenarios.map(s => s.name), "Demography only", "80% interval"];
   $("t").replaceChildren(el("thead", {}, el("tr", {}, ...H.map(h => el("th", {scope: "col"}, h)))), el("tbody", {}, ...R.map(r => el("tr", {}, ...[r.year, num(r.median), `${num(r.p10)} to ${num(r.p90)}`, ...r.scen.map(num), num(r.n50), `${num(r.n10)} to ${num(r.n90)}`].map(v => el("td", {}, String(v)))))));
 }
-function prob() { const v = val($("tv")); if (!isFinite(v)) { $("prob").textContent = "Give a number."; return; } const [a, b] = res.prob(+$("ty").value, v); $("prob").textContent = `With AI: ${pct(a)}. Without AI: ${pct(b)}.`; }
+function prob() { const v = val($("tv")); if (!isFinite(v)) { $("prob").textContent = "Give a number."; return; } const [a, b] = res.prob(+$("ty").value, v); $("prob").textContent = `Full forecast: ${pct(a)}. Demography only: ${pct(b)}.`; }
 function draw(id, R, series, bands, title) {
-  const small = $(id).clientWidth < 600, W = small ? 430 : 860, H = small ? 300 : 380, l = 48, r = small ? 104 : 118, t = 12, b = 30, g = (o, k) => typeof k === "function" ? k(o) : o[k], all = R.flatMap(o => [...series.map(s => g(o, s[1])), ...bands.flatMap(q => [o[q[0]], o[q[1]]])]);
+  const small = $(id).clientWidth < 600, W = small ? 430 : 860, H = small ? 300 : 380, l = 48, r = (small ? 60 : 66) + 6.6 * Math.max(6, ...series.filter(q => q[2] && !q[3]).map(q => Math.min(15, q[0].length))), t = 12, b = 30, g = (o, k) => typeof k === "function" ? k(o) : o[k], all = R.flatMap(o => [...series.map(s => g(o, s[1])), ...bands.flatMap(q => [o[q[0]], o[q[1]]])]);
   let lo = Math.min(...all), hi = Math.max(...all); const raw = (hi - lo || hi) / 5, m = 10 ** Math.floor(Math.log10(raw)), st = [1, 2, 5, 10].map(x => x * m).find(x => x >= raw); lo = Math.max(0, Math.floor(lo / st) * st); hi = Math.ceil(hi / st) * st; if (lo <= hi * .25) lo = 0;
   const X = i => l + i * (W - l - r) / (R.length - 1), Y = v => t + (hi - v) / (hi - lo) * (H - t - b), s = sv("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": title + ". The same numbers are in the table below.", tabindex: 0});
   for (let v = lo; v <= hi + st / 9; v += st) { s.append(sv("line", {x1: l, x2: W - r, y1: Y(v), y2: Y(v), stroke: "#E3EAEC"}), sv("text", {x: l - 8, y: Y(v) + 4, "text-anchor": "end"}, +v.toPrecision(6) >= 1000 ? (+v.toPrecision(6)).toLocaleString("en") : +v.toPrecision(6))); }
@@ -194,7 +194,7 @@ function draw(id, R, series, bands, title) {
   for (const [a, z, c] of bands) s.append(sv("path", {d: "M" + R.map((o, i) => X(i) + " " + Y(o[a])).join("L") + "L" + R.map((o, i) => X(i) + " " + Y(o[z])).reverse().join("L") + "Z", fill: c, opacity: .75}));
   const L = []; for (const [n, k, c, da] of series) if (c) { s.append(sv("path", {d: "M" + R.map((o, i) => X(i) + " " + Y(g(o, k))).join("L"), fill: "none", stroke: c, "stroke-width": da ? 1.5 : 2.5, "stroke-linejoin": "round", ...(da ? {"stroke-dasharray": "5 4"} : {})})); if (!da) L.push({n, v: g(R[R.length - 1], k)}); }
   L.sort((a, c) => c.v - a.v); L.forEach((o, i) => o.y = Math.max(Y(o.v) + 4, i ? L[i - 1].y + 17 : 14)); for (let i = L.length - 1, q = H - b; i >= 0; i--) { L[i].y = Math.min(L[i].y, q); q = L[i].y - 17; }
-  for (const o of L) { const x = sv("text", {x: W - r + 8, y: o.y, class: "v"}, num(o.v)); x.append(sv("tspan", {"font-weight": 400}, " " + (o.n.length > 11 ? o.n.slice(0, 10) + "…" : o.n))); s.append(x); }
+  for (const o of L) { const x = sv("text", {x: W - r + 8, y: o.y, class: "v"}, num(o.v)); x.append(sv("tspan", {"font-weight": 400}, " " + (o.n.length > 15 ? o.n.slice(0, 14) + "…" : o.n))); s.append(x); }
   const hair = sv("line", {y1: t, y2: H - b, stroke: "#52636A", visibility: "hidden"}), tip = el("div", {class: "tip", hidden: ""}); s.append(hair); let at = R.length - 1;
   const on = i => { at = i; hair.setAttribute("x1", X(i)); hair.setAttribute("x2", X(i)); hair.setAttribute("visibility", "visible"); tip.replaceChildren(el("div", {}, String(R[i].year)), ...series.map(([n, k, c]) => el("div", {}, el("i", {style: `background:${c || "#B7C4C8"}`}), el("b", {}, num(g(R[i], k))), n))); tip.hidden = false; const right = i > R.length / 2, f = X(i) / W * 100; tip.style.left = right ? "auto" : `calc(${f}% + 12px)`; tip.style.right = right ? `calc(${100 - f}% + 12px)` : "auto"; };
   const off = () => { tip.hidden = true; hair.setAttribute("visibility", "hidden"); };
@@ -211,7 +211,7 @@ $("open").onclick = () => $("file").click();
 $("file").onchange = async () => { const F = [...$("file").files], j = F.find(f => /\.json$/i.test(f.name)), c = F.find(f => /\.csv$/i.test(f.name)); $("file").value = "";
   try { if (!j || !c) throw Error("choose both files together, the JSON and the CSV"); const k = fromConfig(JSON.parse(await j.text()), (await c.text()).replace(/^\uFEFF/, "")); $("ex").value = ""; fill(k); } catch (e) { $("msg").textContent = "The files could not be opened: " + e.message + ". The values below have not changed."; } };
 $("save").onclick = () => { const b = base(), k = toConfig(res.c, b); give(b + ".json", JSON.stringify(k.json, null, 1), "application/json"); setTimeout(() => give(b + "_cohort.csv", k.csv, "text/csv"), 300); };
-$("csv").onclick = () => { const q = s => /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s, v = x => x.toFixed(4); give(base() + "_forecast.csv", ["year,median,p10,p90," + res.c.scenarios.map(s => q(s.name)).join(",") + ",without_ai_median,without_ai_p10,without_ai_p90", ...res.rows.map(r => [r.year, v(r.median), v(r.p10), v(r.p90), ...r.scen.map(v), v(r.n50), v(r.n10), v(r.n90)].join(","))].join("\n") + "\n", "text/csv"); };
+$("csv").onclick = () => { const q = s => /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s, v = x => x.toFixed(4); give(base() + "_forecast.csv", ["year,median,p10,p90," + res.c.scenarios.map(s => q(s.name)).join(",") + ",demography_only_median,demography_only_p10,demography_only_p90", ...res.rows.map(r => [r.year, v(r.median), v(r.p10), v(r.p90), ...r.scen.map(v), v(r.n50), v(r.n10), v(r.n90)].join(","))].join("\n") + "\n", "text/csv"); };
 fill(fromConfig(EXAMPLES[0].config, EXAMPLES[0].csv));
 </script>
 </body>

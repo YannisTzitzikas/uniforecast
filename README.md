@@ -16,7 +16,7 @@ It accompanies the paper *Universities in the Age of AI: A Dated and Testable Fo
 
 Download the repository and open `gui/index.html`. It needs no installation and no internet connection, and it sends nothing anywhere. Give your own numbers, or start from Greece, China or Italy, and see at once:
 
-- the forecast with AI next to the future without AI, for every year,
+- the full forecast next to demography only (the size of the generations changes, participation stays as it is), for every year,
 - the median of each scenario,
 - the probability of any statement of the form "fewer than X entrants in year Y".
 
